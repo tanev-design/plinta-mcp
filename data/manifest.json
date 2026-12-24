@@ -1,0 +1,93 @@
+{
+  "sourceRepo": "https://github.com/tanev-design/plinta",
+  "sourceCommit": "8926e68",
+  "syncedAt": "2026-12-24T06:00:02.278Z",
+  "termCount": 660,
+  "promptCount": 30,
+  "playbookCount": 13,
+  "totalPlaybookTokensApprox": 14551,
+  "sha256": {
+    "terms": "7512195035651f7650b0384371e80ae32cc5586830024bd45c169e71d35e5a3e",
+    "prompts": "97df6d716e425499bdd211a2a6698c59e0f45c13492bb569cc64d3dca7b02b47"
+  },
+  "playbooks": [
+    {
+      "id": "01",
+      "file": "01-art-direction-and-history.md",
+      "bytes": 6432,
+      "approxTokens": 1608
+    },
+    {
+      "id": "02",
+      "file": "02-design-systems-and-ui.md",
+      "bytes": 3784,
+      "approxTokens": 946
+    },
+    {
+      "id": "03",
+      "file": "03-motion-and-3d.md",
+      "bytes": 3746,
+      "approxTokens": 937
+    },
+    {
+      "id": "04",
+      "file": "04-frontend-frameworks.md",
+      "bytes": 3848,
+      "approxTokens": 962
+    },
+    {
+      "id": "05",
+      "file": "05-backend-and-databases.md",
+      "bytes": 3846,
+      "approxTokens": 962
+    },
+    {
+      "id": "06",
+      "file": "06-security-and-auth.md",
+      "bytes": 4296,
+      "approxTokens": 1074
+    },
+    {
+      "id": "07",
+      "file": "07-seo-aio-geo.md",
+      "bytes": 3914,
+      "approxTokens": 979
+    },
+    {
+      "id": "08",
+      "file": "08-debugging-and-perf.md",
+      "bytes": 4185,
+      "approxTokens": 1047
+    },
+    {
+      "id": "09",
+      "file": "09-testing-and-launch.md",
+      "bytes": 4287,
+      "approxTokens": 1072
+    },
+    {
+      "id": "10",
+      "file": "10-local-first-web-tools.md",
+      "bytes": 4194,
+      "approxTokens": 1049
+    },
+    {
+      "id": "11",
+      "file": "11-copywriting-and-i18n.md",
+      "bytes": 4520,
+      "approxTokens": 1130
+    },
+    {
+      "id": "12",
+      "file": "12-routing-and-modes.md",
+      "bytes": 4947,
+      "approxTokens": 1237
+    },
+    {
+      "id": "13",
+      "file": "13-motion-editorial-anti-slop.md",
+      "bytes": 6190,
+      "approxTokens": 1548
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "name": "plinta-mcp",
+  "version": "1.1.0",
+  "description": "Ground-Truth Workbench MCP server for AI coding agents (Hermes Agent, OpenClaw, Claude Code, Codex, Antigravity): modular live Playwright+axe browser verification, static anti-slop/security gating, local LLM hardware-fit/probe/eval tools, progressive-disclosure routing over 13 Plinta playbooks & 660 EN/BG terms, and optional BgGPT 4 Bulgarian polish.",
+  "type": "module",
+  "bin": {
+    "plinta-mcp": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "data",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "sync": "node scripts/sync-from-craft-atlas.mjs",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "eval:dry": "python evals/run_eval.py --dry-run"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-agents",
+    "openclaw",
+    "hermes-agent",
+    "context-engineering",
+    "bm25",
+    "progressive-disclosure",
+    "playwright",
+    "axe-core",
+    "anti-slop",
+    "local-llm",
+    "llama-cpp",
+    "bggpt",
+    "typescript",
+    "plinta"
+  ],
+  "author": "Stoyan Tanev (tanev-design)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.24.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.2.0"
+  }
+}

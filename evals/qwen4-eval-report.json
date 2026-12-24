@@ -1,0 +1,89 @@
+{
+  "model": "qwen4-35b-a3b",
+  "base_url": "http://127.0.0.1:8081/v1",
+  "passed": 10,
+  "total": 10,
+  "accuracy_pct": 100.0,
+  "results": [
+    {
+      "id": "route-security-stripe",
+      "passed": true,
+      "reason": "ok (plinta_route)",
+      "latency_ms": 6516.1,
+      "prompt_tokens": 731,
+      "completion_tokens": 87
+    },
+    {
+      "id": "search-bg-kerning",
+      "passed": true,
+      "reason": "ok (plinta_search_terms)",
+      "latency_ms": 4414.3,
+      "prompt_tokens": 723,
+      "completion_tokens": 83
+    },
+    {
+      "id": "search-en-owasp",
+      "passed": true,
+      "reason": "ok (plinta_search_terms)",
+      "latency_ms": 5155.8,
+      "prompt_tokens": 727,
+      "completion_tokens": 105
+    },
+    {
+      "id": "playbook-seo",
+      "passed": true,
+      "reason": "ok (plinta_get_playbook)",
+      "latency_ms": 2210.9,
+      "prompt_tokens": 722,
+      "completion_tokens": 39
+    },
+    {
+      "id": "prompt-dark-theme",
+      "passed": true,
+      "reason": "ok (plinta_get_prompt)",
+      "latency_ms": 3058.9,
+      "prompt_tokens": 726,
+      "completion_tokens": 55
+    },
+    {
+      "id": "gate-audit",
+      "passed": true,
+      "reason": "ok (plinta_gate)",
+      "latency_ms": 2318.8,
+      "prompt_tokens": 722,
+      "completion_tokens": 44
+    },
+    {
+      "id": "budget-check",
+      "passed": true,
+      "reason": "ok (plinta_budget_report)",
+      "latency_ms": 3278.3,
+      "prompt_tokens": 731,
+      "completion_tokens": 62
+    },
+    {
+      "id": "doctor-health",
+      "passed": true,
+      "reason": "ok (plinta_doctor)",
+      "latency_ms": 1533.9,
+      "prompt_tokens": 719,
+      "completion_tokens": 26
+    },
+    {
+      "id": "route-motion-3d",
+      "passed": true,
+      "reason": "ok (plinta_route)",
+      "latency_ms": 4230.8,
+      "prompt_tokens": 721,
+      "completion_tokens": 87
+    },
+    {
+      "id": "bg-route-seo",
+      "passed": true,
+      "reason": "ok (plinta_route)",
+      "latency_ms": 5555.2,
+      "prompt_tokens": 733,
+      "completion_tokens": 116
+    }
+  ]
+}

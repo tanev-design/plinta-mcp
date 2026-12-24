@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "plinta": {
+      "command": "node",
+      "args": [
+        "/opt/plinta-mcp/dist/index.js",
+        "--modules=verify,llm,craft"
+      ],
+      "env": {
+        "PLINTA_ALLOWED_DIRS": "/home/agent/workspaces"
+      }
+    }
+  }
+}

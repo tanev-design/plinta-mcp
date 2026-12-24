@@ -1,0 +1,64 @@
+[
+  {
+    "id": "route-security-stripe",
+    "prompt": "We are launching a SaaS checkout with Stripe webhooks and Supabase RLS. Which Plinta playbooks should I load?",
+    "expect_tool": "plinta_route",
+    "expect_arg_keys": ["prompt"]
+  },
+  {
+    "id": "search-bg-kerning",
+    "prompt": "Обясни ми на български какво е кърнинг и дай практически съвет.",
+    "expect_tool": "plinta_search_terms",
+    "expect_arg_keys": ["query"]
+  },
+  {
+    "id": "search-en-owasp",
+    "prompt": "Look up a concise definition of Core Web Vitals or CLS from the Plinta lexicon in English.",
+    "expect_tool": "plinta_search_terms",
+    "expect_arg_keys": ["query"]
+  },
+  {
+    "id": "playbook-seo",
+    "prompt": "Fetch the full Plinta SEO/AIO/GEO playbook (ID 07).",
+    "expect_tool": "plinta_get_playbook",
+    "expect_arg_keys": ["id"],
+    "expect_arg_values": { "id": "07" }
+  },
+  {
+    "id": "prompt-dark-theme",
+    "prompt": "Give me the Plinta prompt blueprint p03 for zero-FOUC dark and light theme switching.",
+    "expect_tool": "plinta_get_prompt",
+    "expect_arg_keys": ["id"],
+    "expect_arg_values": { "id": "p03" }
+  },
+  {
+    "id": "gate-audit",
+    "prompt": "Run the static craft and secret-leak production gate on the folder ./demo-site.",
+    "expect_tool": "plinta_gate",
+    "expect_arg_keys": ["targetDir"]
+  },
+  {
+    "id": "budget-check",
+    "prompt": "Estimate how many tokens I save by routing instead of loading all 12 playbooks for a React Tailwind dashboard task.",
+    "expect_tool": "plinta_budget_report",
+    "expect_arg_keys": ["prompt"]
+  },
+  {
+    "id": "doctor-health",
+    "prompt": "Check whether the Plinta MCP server corpus and sandbox roots are healthy.",
+    "expect_tool": "plinta_doctor",
+    "expect_arg_keys": []
+  },
+  {
+    "id": "route-motion-3d",
+    "prompt": "Which playbooks apply to a Three.js scroll animation with GSAP ScrollTrigger?",
+    "expect_tool": "plinta_route",
+    "expect_arg_keys": ["prompt"]
+  },
+  {
+    "id": "bg-route-seo",
+    "prompt": "Кои наръчници от Plinta да заредя за СЕО, структурирани данни и тъмна тема?",
+    "expect_tool": "plinta_route",
+    "expect_arg_keys": ["prompt"]
+  }
+]

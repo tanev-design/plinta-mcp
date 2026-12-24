@@ -1,0 +1,19 @@
+# Hermes Agent MCP entry (~/.hermes/config.yaml)
+# Default active modules: verify,llm,craft (+ bg auto-enabled only when BGGPT_API_KEY or BGGPT_BASE_URL is set)
+mcp_servers:
+  plinta:
+    command: node
+    args:
+      - "/opt/plinta-mcp/dist/index.js"   # or D:/plinta-mcp/dist/index.js on Windows
+      # Optional: restrict loaded modules to keep tool schemas minimal for small context windows
+      # - "--modules=verify,llm"
+    env:
+      PLINTA_ALLOWED_DIRS: "/home/agent/workspaces"
+      # Optional alternative to --modules CLI flag:
+      # PLINTA_MODULES: "verify,llm,craft"
+      # Optional custom Playwright node_modules path for plinta_verify_page:
+      # PLINTA_PLAYWRIGHT_PATH: "/opt/playwright/node_modules"
+      # Optional INSAIT BgGPT 4 (cloud or local llama-server) for plinta_bg_polish:
+      # BGGPT_BASE_URL: "http://127.0.0.1:8082/v1"
+      # BGGPT_API_KEY: "your-key-if-using-hosted-endpoint"
+      # BGGPT_MODEL: "BgGPT-4"
