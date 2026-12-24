@@ -18,7 +18,15 @@ jobs:
         with:
           python-version: "3.12"
       - run: npm ci
+      - name: Install Playwright & axe-core for live verification tests
+        run: |
+          mkdir -p /tmp/plinta-pw
+          npm --prefix /tmp/plinta-pw install --no-save playwright axe-core
+          /tmp/plinta-pw/node_modules/.bin/playwright install chromium
+          /tmp/plinta-pw/node_modules/.bin/playwright install-deps chromium
       - run: npm run typecheck
       - run: npm run build
       - run: npm test
+        env:
+          PLINTA_PLAYWRIGHT_PATH: /tmp/plinta-pw
       - run: npm run eval:dry
